@@ -1,0 +1,14 @@
+{
+  "name": "coffee-master",
+  "description": "Professional learning codebase built with SCSS.",
+  "topics": [
+    "scss",
+    "learning",
+    "optimized-portfolio"
+  ],
+  "homepage_url": "https://github.com/mohitlakhara-ind/coffee-master",
+  "private": false,
+  "has_issues": true,
+  "has_projects": true,
+  "has_wiki": true
+}

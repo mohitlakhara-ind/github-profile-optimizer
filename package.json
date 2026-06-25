@@ -1,0 +1,26 @@
+{
+  "name": "github-profile-optimizer",
+  "version": "1.0.0",
+  "description": "Automated CLI tool to discover, audit, optimize, and clean up public and private GitHub repositories.",
+  "main": "cli.js",
+  "scripts": {
+    "start": "node cli.js",
+    "discover": "node scripts/discover_repos.js",
+    "optimize": "node scripts/optimize_all.js",
+    "push": "node scripts/push_optimizations.js",
+    "devops": "node scripts/add_devops_assets.js",
+    "audit": "node scripts/run_audit.js",
+    "clean:public": "node scripts/check_meaningless.js && node scripts/delete_repos.js",
+    "clean:private": "node scripts/check_private_repos.js && node scripts/check_private_meaningless.js && node scripts/delete_private_repos.js"
+  },
+  "keywords": [
+    "github",
+    "portfolio",
+    "optimizer",
+    "recruiter-ready",
+    "clean-up",
+    "cli"
+  ],
+  "author": "Antigravity IDE & Pair Programmer",
+  "license": "MIT"
+}

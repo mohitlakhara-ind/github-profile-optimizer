@@ -1,0 +1,17 @@
+{
+  "name": "nexus",
+  "description": "Professional ai codebase built with JavaScript.",
+  "topics": [
+    "javascript",
+    "ai",
+    "optimized-portfolio",
+    "artificial-intelligence",
+    "openai",
+    "gemini"
+  ],
+  "homepage_url": "https://github.com/mohitlakhara-ind/nexus",
+  "private": false,
+  "has_issues": true,
+  "has_projects": true,
+  "has_wiki": true
+}

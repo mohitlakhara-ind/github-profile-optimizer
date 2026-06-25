@@ -1,0 +1,14 @@
+{
+  "name": "growing-temp",
+  "description": "Professional learning codebase built with JavaScript.",
+  "topics": [
+    "javascript",
+    "learning",
+    "optimized-portfolio"
+  ],
+  "homepage_url": "https://github.com/mohitlakhara-ind/growing-temp",
+  "private": false,
+  "has_issues": true,
+  "has_projects": true,
+  "has_wiki": true
+}

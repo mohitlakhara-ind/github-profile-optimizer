@@ -1,0 +1,14 @@
+{
+  "name": "Banking-System-C-lang",
+  "description": "Professional learning codebase built with C.",
+  "topics": [
+    "c",
+    "learning",
+    "optimized-portfolio"
+  ],
+  "homepage_url": "https://github.com/mohitlakhara-ind/Banking-System-C-lang",
+  "private": false,
+  "has_issues": true,
+  "has_projects": true,
+  "has_wiki": true
+}

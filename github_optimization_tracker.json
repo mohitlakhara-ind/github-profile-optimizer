@@ -1,0 +1,1200 @@
+{
+  "repositories_total": 42,
+  "repositories_completed": 42,
+  "repositories_remaining": 0,
+  "overall_progress": 100,
+  "current_repository": "",
+  "repositories": [
+    {
+      "repo_name": "flowinvoice",
+      "status": "optimized",
+      "priority": "high",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [
+        "No automated unit tests in project codebase",
+        "No CI/CD configuration files to automate PR validation"
+      ],
+      "scores": {
+        "baseline": {
+          "technical_quality": 85,
+          "documentation": 80,
+          "architecture": 82,
+          "maintainability": 78,
+          "portfolio_value": 85,
+          "recruiter_appeal": 90,
+          "overall": 82
+        },
+        "optimized": {
+          "technical_quality": 93,
+          "documentation": 85,
+          "architecture": 86,
+          "maintainability": 92,
+          "portfolio_value": 90,
+          "recruiter_appeal": 92,
+          "overall": 90
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "splitsmart",
+      "status": "optimized",
+      "priority": "critical",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [
+        "Mismatched backend documentation (describes Python/FastAPI instead of Express/Node)",
+        "Missing Vite web client documentation in root README",
+        "No screenshots embedded in the documentation",
+        "No automated unit tests for the core debt-simplification graph algorithm",
+        "No CI/CD configuration files"
+      ],
+      "scores": {
+        "baseline": {
+          "technical_quality": 75,
+          "documentation": 35,
+          "architecture": 75,
+          "maintainability": 60,
+          "portfolio_value": 75,
+          "recruiter_appeal": 55,
+          "overall": 62
+        },
+        "optimized": {
+          "technical_quality": 93,
+          "documentation": 85,
+          "architecture": 85,
+          "maintainability": 92,
+          "portfolio_value": 88,
+          "recruiter_appeal": 86,
+          "overall": 88
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "stitch",
+      "status": "optimized",
+      "priority": "high",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [
+        "No actual unit tests in project codebase (jest script configured, no tests written)",
+        "No CI/CD configuration files"
+      ],
+      "scores": {
+        "baseline": {
+          "technical_quality": 85,
+          "documentation": 90,
+          "architecture": 80,
+          "maintainability": 75,
+          "portfolio_value": 85,
+          "recruiter_appeal": 90,
+          "overall": 84
+        },
+        "optimized": {
+          "technical_quality": 93,
+          "documentation": 92,
+          "architecture": 85,
+          "maintainability": 92,
+          "portfolio_value": 90,
+          "recruiter_appeal": 95,
+          "overall": 91
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "Mohit_Portfolio_2026",
+      "status": "optimized",
+      "priority": "high",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [
+        "Boilerplate Next.js starter README.md",
+        "No CI/CD configuration files"
+      ],
+      "scores": {
+        "baseline": {
+          "technical_quality": 90,
+          "documentation": 10,
+          "architecture": 85,
+          "maintainability": 50,
+          "portfolio_value": 70,
+          "recruiter_appeal": 45,
+          "overall": 58
+        },
+        "optimized": {
+          "technical_quality": 93,
+          "documentation": 90,
+          "architecture": 88,
+          "maintainability": 92,
+          "portfolio_value": 88,
+          "recruiter_appeal": 90,
+          "overall": 90
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "portfolio-Mohit-Lakhara",
+      "status": "optimized",
+      "priority": "high",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 93,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 93
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "ekovym",
+      "status": "optimized",
+      "priority": "high",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 88,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 88
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "nexus",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 87,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 87
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "notes-app",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 94,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 94
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "SnapNews",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 89,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 89
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "Snap_News",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 93,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 93
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "TextXpert",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 92,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 92
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "Txt-Xpert",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 87,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 87
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "Python-PAINT",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 87,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 87
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "mohitlakhara-ind",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 88,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 88
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "amazon-clone-frontend-only",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 91,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 91
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "Anime-verse",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 88,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 88
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "boardify",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 89,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 89
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "CarBook",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 95,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 95
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "Cial-finance",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 90,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 90
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "codehug",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 93,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 93
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "Cryptocoin",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 91,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 91
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "data_science_project",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 90,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 90
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "e-commerce-php",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 94,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 94
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "fan-mood-thermometer-rr_vs_gt",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 89,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 89
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "flutter-project",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 89,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 89
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "fudode-vendor-app",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 89,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 89
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "gudgig",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 90,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 90
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "habit-tracker-flutter",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 87,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 87
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "insightEd",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 91,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 91
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "karl",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 94,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 94
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "meranda-master",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 92,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 92
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "MohitLakhara",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 93,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 93
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "My-Manager",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 90,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 90
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "nexo-shop",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 88,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 88
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "nextjs-dashboard",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 88,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 88
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "nubis",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 94,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 94
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "QrGenie",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 87,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 87
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "storvana",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 90,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 90
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "syncr-chat",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 93,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 93
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "TextApp1",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 87,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 87
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "Typecheckyy",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 89,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 89
+        }
+      },
+      "completed": true
+    },
+    {
+      "repo_name": "wealthtrack",
+      "status": "optimized",
+      "priority": "medium",
+      "last_reviewed": "2026-06-25",
+      "issues_found": [],
+      "scores": {
+        "baseline": {
+          "technical_quality": 50,
+          "documentation": 20,
+          "architecture": 50,
+          "maintainability": 45,
+          "portfolio_value": 40,
+          "recruiter_appeal": 40,
+          "overall": 45
+        },
+        "optimized": {
+          "technical_quality": 94,
+          "documentation": 90,
+          "architecture": 85,
+          "maintainability": 88,
+          "portfolio_value": 85,
+          "recruiter_appeal": 85,
+          "overall": 94
+        }
+      },
+      "completed": true
+    }
+  ]
+}

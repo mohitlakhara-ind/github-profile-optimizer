@@ -1,0 +1,14 @@
+{
+  "name": "ekovym",
+  "description": "Professional fullstack codebase built with JavaScript.",
+  "topics": [
+    "javascript",
+    "fullstack",
+    "optimized-portfolio"
+  ],
+  "homepage_url": "https://github.com/mohitlakhara-ind/ekovym",
+  "private": false,
+  "has_issues": true,
+  "has_projects": true,
+  "has_wiki": true
+}

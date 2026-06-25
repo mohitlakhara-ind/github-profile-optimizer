@@ -1,0 +1,14 @@
+{
+  "name": "Txt-Xpert",
+  "description": "Professional utility codebase built with JavaScript.",
+  "topics": [
+    "javascript",
+    "utility",
+    "optimized-portfolio"
+  ],
+  "homepage_url": "https://github.com/mohitlakhara-ind/Txt-Xpert",
+  "private": false,
+  "has_issues": true,
+  "has_projects": true,
+  "has_wiki": true
+}
